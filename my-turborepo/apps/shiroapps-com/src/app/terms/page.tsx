@@ -1,13 +1,21 @@
 import React from 'react';
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, webPageJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Terms & Conditions | SHIRO Apps',
-  description: 'Terms and Conditions for SHIRO Apps services',
-};
+const title = 'Terms & Conditions | SHIRO Apps';
+const description = 'Terms and Conditions for SHIRO Apps services';
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/terms',
+  keywords: 'terms and conditions, SHIRO Apps terms, terms of service',
+});
 
 export default function TermsPage() {
   return (
+    <>
+    <JsonLd data={webPageJsonLd({ title, description, path: '/terms' })} />
     <div className="max-w-4xl mx-auto px-6 py-20">
       <h1 className="text-4xl font-bold mb-8">Terms & Conditions</h1>
       <div className="prose prose-lg">
@@ -20,5 +28,6 @@ export default function TermsPage() {
         <p>Questions: <a href="mailto:info@shiroapps.com" className="text-primary">info@shiroapps.com</a></p>
       </div>
     </div>
+    </>
   );
 }

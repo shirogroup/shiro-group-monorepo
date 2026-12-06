@@ -1,11 +1,16 @@
 import React from 'react';
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, webPageJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Case Studies | AI Development Portfolio - SHIRO Apps',
-  description: 'Portfolio of AI-powered applications: InstantResumeAI, ResumeBlast.ai, CloudSourceHRM. Custom AI development case studies.',
+const title = 'Case Studies | AI Development Portfolio - SHIRO Apps';
+const description = 'Portfolio of AI-powered applications: InstantResumeAI, ResumeBlast.ai, CloudSourceHRM. Custom AI development case studies.';
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/case-studies',
   keywords: 'AI case studies, custom AI development portfolio, AI applications, resume AI, HR automation',
-};
+});
 
 export default function CaseStudiesPage() {
   const studies = [
@@ -43,6 +48,7 @@ export default function CaseStudiesPage() {
 
   return (
     <>
+      <JsonLd data={webPageJsonLd({ title, description, path: '/case-studies' })} />
       <section className="bg-secondary text-white py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h1 className="text-5xl font-bold mb-6">Case Studies</h1>

@@ -1,14 +1,21 @@
-import type { Metadata } from 'next'
 import AppsGrid from '@/components/AppsGrid'
+import JsonLd from '@/components/JsonLd'
+import { appsCollectionJsonLd, pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Our Apps - AI Products Built and Shipped by ShiroApps',
-  description: 'Explore AI-powered apps built by ShiroApps and our sister companies, spanning HR & recruiting, marketing, learning, legal, and developer tools.',
+const title = 'Our Apps - AI Products Built and Shipped by ShiroApps'
+const description = 'Explore AI-powered apps built by ShiroApps and our sister companies, spanning HR & recruiting, marketing, learning, legal, and developer tools.'
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/apps',
   keywords: 'AI apps portfolio, AI SaaS products, InstantResumeAI, ResumeBlast, CloudSourceHRM, Shijo.ai, Mukha.ai, Rebuix, StarLegalAI',
-}
+})
 
 export default function AppsPage() {
   return (
+    <>
+    <JsonLd data={appsCollectionJsonLd(title, description)} />
     <div className="bg-white">
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-12">
@@ -20,5 +27,6 @@ export default function AppsPage() {
         <AppsGrid />
       </section>
     </div>
+    </>
   )
 }

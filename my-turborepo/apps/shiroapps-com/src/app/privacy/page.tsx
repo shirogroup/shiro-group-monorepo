@@ -1,13 +1,21 @@
 import React from 'react';
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, webPageJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Privacy Policy | SHIRO Apps',
-  description: 'Privacy Policy for SHIRO Apps and SHIRO Technologies services',
-};
+const title = 'Privacy Policy | SHIRO Apps';
+const description = 'Privacy Policy for SHIRO Apps and SHIRO Technologies services';
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/privacy',
+  keywords: 'privacy policy, SHIRO Apps privacy, SHIRO Technologies privacy, privacy inquiries',
+});
 
 export default function PrivacyPage() {
   return (
+    <>
+    <JsonLd data={webPageJsonLd({ title, description, path: '/privacy' })} />
     <div className="max-w-4xl mx-auto px-6 py-20">
       <h1 className="text-4xl font-bold mb-8">Privacy Policy</h1>
       <div className="prose prose-lg">
@@ -20,5 +28,6 @@ export default function PrivacyPage() {
         <p>For privacy inquiries: <a href="mailto:info@shiroapps.com" className="text-primary">info@shiroapps.com</a></p>
       </div>
     </div>
+    </>
   );
 }
