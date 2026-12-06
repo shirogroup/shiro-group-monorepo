@@ -1,15 +1,31 @@
 import Link from 'next/link'
 import B2BFooterCTA from '@/components/B2BFooterCTA'
-import type { Metadata } from 'next'
+import JsonLd from '@/components/JsonLd'
+import { appPageJsonLd, pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'InstantResumeAI - AI-Powered Resume Builder & Enhancement Tool',
-  description: 'Upload your resume, add a job description, and get an AI-enhanced, ATS-optimized resume back in minutes.',
+const title = 'InstantResumeAI - AI-Powered Resume Builder & Enhancement Tool'
+const description = 'Upload your resume, add a job description, and get an AI-enhanced, ATS-optimized resume back in minutes.'
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/instantresumeai',
   keywords: 'AI resume builder, resume enhancement, ATS optimization, InstantResumeAI',
-}
+})
 
 export default function InstantResumeAIPage() {
   return (
+    <>
+    <JsonLd
+      data={appPageJsonLd({
+        title,
+        description,
+        path: '/instantresumeai',
+        name: 'InstantResumeAI',
+        applicationCategory: 'AI Resume Builder',
+        applicationUrl: 'https://instantresumeai.com',
+      })}
+    />
     <div className="bg-white">
       {/* Hero */}
       <section className="bg-gray-50 py-20">
@@ -340,5 +356,6 @@ export default function InstantResumeAIPage() {
         budget="under $10K"
       />
     </div>
+    </>
   )
 }

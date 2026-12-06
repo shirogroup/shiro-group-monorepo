@@ -1,13 +1,21 @@
 import ContactForm from '@/components/ContactForm'
-import type { Metadata } from 'next'
+import JsonLd from '@/components/JsonLd'
+import { pageMetadata, webPageJsonLd } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Contact ShiroApps - Book a Free AI Hiring Compliance Gap-Check Call',
-  description: 'Get in touch with ShiroApps about AI hiring compliance audits, human-in-the-loop review services, or general inquiries.',
-}
+const title = 'Contact ShiroApps - Book a Free AI Hiring Compliance Gap-Check Call'
+const description = 'Get in touch with ShiroApps about AI hiring compliance audits, human-in-the-loop review services, or general inquiries.'
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/contact',
+  keywords: 'contact ShiroApps, book a gap-check call, AI hiring compliance inquiry, human-in-the-loop review, general inquiry',
+})
 
 export default function ContactPage() {
   return (
+    <>
+    <JsonLd data={webPageJsonLd({ title, description, path: '/contact', type: 'ContactPage' })} />
     <div className="bg-white py-20">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
@@ -24,5 +32,6 @@ export default function ContactPage() {
         </div>
       </div>
     </div>
+    </>
   )
 }

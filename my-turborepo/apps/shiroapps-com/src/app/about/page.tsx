@@ -1,16 +1,22 @@
 import React from 'react';
 import Link from 'next/link';
-import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, webPageJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'About SHIRO Apps | Custom AI Development - 24 Years Experience',
-  description: 'SHIRO Apps - Division of SHIRO Technologies (founded 2001). 24 years of software development, offshore AI services.',
+const title = 'About SHIRO Apps | Custom AI Development - 24 Years Experience';
+const description = 'SHIRO Apps - Division of SHIRO Technologies (founded 2001). 24 years of software development, offshore AI services.';
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/about',
   keywords: 'about SHIRO Apps, AI development company, offshore software development, SHIRO Technologies',
-};
+});
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={webPageJsonLd({ title, description, path: '/about' })} />
       <section className="bg-secondary text-white py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h1 className="text-5xl font-bold mb-6">24 Years of Software Excellence</h1>

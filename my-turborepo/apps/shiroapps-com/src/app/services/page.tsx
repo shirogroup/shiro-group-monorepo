@@ -1,11 +1,16 @@
 import React from 'react';
-import { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { pageMetadata, webPageJsonLd } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'AI Development Services | Custom AI Software Development & Outsourcing',
-  description: 'Custom AI development services: agentic AI systems, ML models, MVP development, team augmentation. 50-70% cost savings with offshore AI development.',
+const title = 'AI Development Services | Custom AI Software Development & Outsourcing';
+const description = 'Custom AI development services: agentic AI systems, ML models, MVP development, team augmentation. 50-70% cost savings with offshore AI development.';
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '/services',
   keywords: 'custom AI development, outsource AI development, offshore AI services, AI automation, machine learning development, agentic AI development, AI integration services, AI team augmentation',
-};
+});
 
 interface ServiceCardProps {
   icon: React.ReactNode;
@@ -136,6 +141,7 @@ export default function ServicesPage() {
 
   return (
     <>
+      <JsonLd data={webPageJsonLd({ title, description, path: '/services' })} />
       <section className="bg-secondary text-white py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h1 className="text-5xl font-bold mb-6">AI Development Services</h1>

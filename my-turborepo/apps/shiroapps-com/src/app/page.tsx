@@ -1,5 +1,17 @@
 import Link from 'next/link'
 import AssessmentTool from '@/components/AssessmentTool'
+import JsonLd from '@/components/JsonLd'
+import { pageMetadata, webPageJsonLd } from '@/lib/seo'
+
+const title = 'ShiroApps - AI Hiring Compliance Audits & Human-in-the-Loop Oversight'
+const description = 'Free EU AI Act / US state law risk assessment for AI hiring tools, plus compliance audits and staffed human-in-the-loop review services for recruiting teams and HR-tech builders.'
+
+export const metadata = pageMetadata({
+  title,
+  description,
+  path: '',
+  keywords: 'EU AI Act compliance, AI hiring audit, human in the loop review, AI governance, Article 14 human oversight, NYC Local Law 144, California SB-833, Colorado AI Act, AI recruitment compliance, HITL review service',
+})
 
 const SERVICES = [
   {
@@ -48,6 +60,8 @@ const APPS_TEASER = [
 
 export default function HomePage() {
   return (
+    <>
+    <JsonLd data={webPageJsonLd({ title, description, path: '' })} />
     <div className="bg-white">
       {/* HERO */}
       <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-14 text-center">
@@ -184,5 +198,6 @@ export default function HomePage() {
         </div>
       </section>
     </div>
+    </>
   )
 }
