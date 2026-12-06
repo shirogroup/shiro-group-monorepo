@@ -29,7 +29,7 @@ export default function Page() {
         name="Shijo.ai"
         tagline="AI-powered marketing tools for content, SEO, advertising, and social media."
         category="Marketing"
-        status="In Development"
+        status="Live"
         description="Shijo.ai delivers AI-powered marketing tools to digital marketers, agencies, and content creators, generating marketing content across five categories — Social Media, SEO, Advertising, Email, and Content — through structured workflows powered by the Claude API."
         highlights={[
           'Tools spanning social media, SEO, advertising, email, and content',

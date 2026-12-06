@@ -29,12 +29,12 @@ export default function Page() {
         name="GenAICourse"
         tagline="A Learning Management System built for AI and technology education."
         category="Learning"
-        status="Launching"
+        status="Live"
         description="GenAICourse is a Learning Management System covering the full student lifecycle — enroll, learn, assess, certify, pay — with an API-first architecture. The platform targets B2C learners with nascent B2B potential."
         highlights={[
           'Full student lifecycle: enrollment through certification',
           'API-first architecture with modern CI/CD',
-          'Currently in active development ahead of launch',
+          'Online generative AI courses with a certificate of completion',
         ]}
         externalUrl="https://genaicourse.io"
       />

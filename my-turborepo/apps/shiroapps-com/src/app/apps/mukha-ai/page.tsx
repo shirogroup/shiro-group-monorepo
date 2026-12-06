@@ -27,13 +27,13 @@ export default function Page() {
       />
       <AppDetailTemplate
         name="Mukha.ai"
-        tagline="AI-generated professional headshots from a selfie, in minutes."
+        tagline="Studio-quality professional headshots from your selfies, in as fast as 15 minutes."
         category="Creative AI"
         status="Live"
-        description="Mukha.ai transforms ordinary selfies into studio-quality professional headshots using generative AI. It serves job seekers, corporate professionals, and enterprises seeking a cost-effective, instant alternative to traditional photography sessions."
+        description="Mukha.ai turns selfies into studio-quality professional headshots. Upload 6–20 clear selfies from different angles. Quick Starter packs are ready in as fast as 15 minutes, and full packs in under 60 minutes."
         highlights={[
-          'Studio-quality headshots generated from a single selfie',
-          'Instant turnaround versus scheduling a photo session',
+          'Upload 6–20 clear selfies from different angles',
+          'Ready in as fast as 15 minutes; full packs under 60 minutes',
           'Live, revenue-generating production application',
         ]}
         externalUrl="https://www.mukha.ai"

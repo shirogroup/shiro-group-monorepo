@@ -80,6 +80,7 @@ export function appPageJsonLd({
   name,
   applicationCategory,
   applicationUrl,
+  offers,
 }: {
   title: string
   description: string
@@ -87,6 +88,7 @@ export function appPageJsonLd({
   name: string
   applicationCategory: string
   applicationUrl: string
+  offers?: { name: string; price: string; description?: string }[]
 }) {
   return {
     '@context': 'https://schema.org',
@@ -101,6 +103,17 @@ export function appPageJsonLd({
       description,
       applicationCategory,
       url: applicationUrl,
+      ...(offers
+        ? {
+            offers: offers.map((offer) => ({
+              '@type': 'Offer',
+              name: offer.name,
+              price: offer.price,
+              priceCurrency: 'USD',
+              ...(offer.description ? { description: offer.description } : {}),
+            })),
+          }
+        : {}),
     },
   }
 }
