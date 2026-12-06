@@ -13,6 +13,45 @@ export const metadata = pageMetadata({
   keywords: 'AI resume builder, resume enhancement, ATS optimization, InstantResumeAI',
 })
 
+const PLANS = [
+  {
+    name: 'Freemium',
+    price: '$0',
+    period: '',
+    description: 'Perfect for getting started and trying out the basics.',
+    features: ['Max Enhancements: 10 / month', 'Resume Preview: No', 'Resume Download: Yes'],
+    cta: 'Get Started',
+    highlighted: false,
+  },
+  {
+    name: 'Starter',
+    price: '$12',
+    period: '/month',
+    description: 'For job seekers applying to multiple roles.',
+    features: ['Max Enhancements: 30 / month', 'Enable Preview: Yes', 'Resume Download: Yes', 'Limited ATS: Yes'],
+    cta: 'Choose Starter',
+    highlighted: false,
+  },
+  {
+    name: 'Pro',
+    price: '$24',
+    period: '/month',
+    description: 'For power users and professionals.',
+    features: ['Max Enhancements: 100 / month', 'Enable Preview: Yes', 'Full ATS: Yes', 'Resume Match: Yes'],
+    cta: 'Choose Pro',
+    highlighted: true,
+  },
+  {
+    name: 'Enterprise',
+    price: 'Contact Us',
+    period: '',
+    description: 'Custom solutions for teams and businesses.',
+    features: ['Max Enhancements: Custom', 'Features: Customised', 'Dedicated Support: Yes', 'Team Management: Yes'],
+    cta: 'Contact Sales',
+    highlighted: false,
+  },
+]
+
 export default function InstantResumeAIPage() {
   return (
     <>
@@ -24,6 +63,11 @@ export default function InstantResumeAIPage() {
         name: 'InstantResumeAI',
         applicationCategory: 'AI Resume Builder',
         applicationUrl: 'https://instantresumeai.com',
+        offers: [
+          { name: 'Freemium', price: '0', description: 'Perfect for getting started and trying out the basics.' },
+          { name: 'Starter', price: '12', description: 'For job seekers applying to multiple roles. Billed monthly.' },
+          { name: 'Pro', price: '24', description: 'For power users and professionals. Billed monthly.' },
+        ],
       })}
     />
     <div className="bg-white">
@@ -74,7 +118,7 @@ export default function InstantResumeAIPage() {
             <div className="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg">
               <h3 className="text-xl font-bold text-red-900 mb-3">❌ The Problem</h3>
               <p className="text-red-700">
-                78% of resumes never reach human eyes due to ATS filters. Traditional resume builders create formats that get rejected by automated systems.
+                Over 85% of resumes are filtered out by Applicant Tracking Systems before they ever reach human eyes.
               </p>
             </div>
             <div className="bg-gray-50 border-l-4 border-secondary p-6 rounded-lg">
@@ -112,7 +156,7 @@ export default function InstantResumeAIPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">ATS Optimization</h3>
               <p className="text-gray-600">
-                Formatting that passes 95% of Applicant Tracking Systems including Workday, Greenhouse, and Taleo.
+                Compare your resume with a job description and get suggestions for missing skills and keywords.
               </p>
             </div>
 
@@ -120,9 +164,9 @@ export default function InstantResumeAIPage() {
               <div className="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center mb-4">
                 <span className="text-2xl">🎨</span>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Industry Templates</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">DOCX Resume Files</h3>
               <p className="text-gray-600">
-                20+ professionally designed layouts for tech, finance, healthcare, and more. Fully customizable.
+                Upload a DOC or DOCX resume (DOCX files only, max 10MB) and download the optimized resume as a DOCX file.
               </p>
             </div>
           </div>
@@ -153,136 +197,63 @@ export default function InstantResumeAIPage() {
             <div className="text-center">
               <div className="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">3</div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Download & Apply</h3>
-              <p className="text-gray-600">Export as PDF, DOCX, or TXT and start applying to jobs immediately.</p>
+              <p className="text-gray-600">Download your optimized resume as a DOCX file.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Pricing */}
+      {/* Pricing — names, prices, and feature labels copied from instantresumeai.com */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Simple Pricing</h2>
-            <p className="text-xl text-gray-600">Choose the plan that works for you</p>
+            <p className="text-xl text-gray-600">Transparent pricing. No hidden fees. Cancel anytime.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            <div className="bg-white rounded-xl shadow-lg p-8 border-2 border-gray-200">
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">Free</h3>
-              <div className="text-4xl font-bold text-gray-900 mb-6">$0</div>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  1 resume
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  Basic templates
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  PDF export
-                </li>
-              </ul>
-              <a 
-                href="https://instantresumeai.com" 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full text-center border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary/5 transition-colors"
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+            {PLANS.map((plan) => (
+              <div
+                key={plan.name}
+                className={`bg-white rounded-xl p-8 border-2 relative ${
+                  plan.highlighted ? 'shadow-2xl border-primary' : 'shadow-lg border-gray-200'
+                }`}
               >
-                Get Started Free
-              </a>
-            </div>
-
-            <div className="bg-white rounded-xl shadow-2xl p-8 border-2 border-primary relative">
-              <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-                <span className="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold">Popular</span>
+                {plan.highlighted && (
+                  <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                    <span className="bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</span>
+                  </div>
+                )}
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">{plan.name}</h3>
+                <p className="text-sm text-gray-600 mb-4">{plan.description}</p>
+                <div className="text-4xl font-bold text-gray-900 mb-6">
+                  {plan.price}
+                  {plan.period && <span className="text-lg text-gray-600">{plan.period}</span>}
+                </div>
+                <ul className="space-y-3 mb-8">
+                  {plan.features.map((feature) => (
+                    <li key={feature} className="flex items-start text-gray-700 text-sm">
+                      <svg className="w-5 h-5 text-primary mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                      </svg>
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href="https://instantresumeai.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`block w-full text-center px-6 py-3 rounded-lg font-semibold ${
+                    plan.highlighted
+                      ? 'gradient-bg text-white hover:opacity-90 transition-opacity'
+                      : 'border-2 border-primary text-primary hover:bg-primary/5 transition-colors'
+                  }`}
+                >
+                  {plan.cta}
+                </a>
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">Pro</h3>
-              <div className="text-4xl font-bold text-gray-900 mb-6">
-                $9.99<span className="text-lg text-gray-600">/mo</span>
-              </div>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  Unlimited resumes
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  Premium templates
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  All export formats
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  LinkedIn integration
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  Priority support
-                </li>
-              </ul>
-              <a 
-                href="https://instantresumeai.com" 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full text-center gradient-bg text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
-              >
-                Start Pro Trial
-              </a>
-            </div>
-
-            <div className="bg-white rounded-xl shadow-lg p-8 border-2 border-gray-200">
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">One-Time</h3>
-              <div className="text-4xl font-bold text-gray-900 mb-6">$4.99</div>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  1 additional resume
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  No subscription
-                </li>
-                <li className="flex items-center text-gray-700">
-                  <svg className="w-5 h-5 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  All formats
-                </li>
-              </ul>
-              <a 
-                href="https://instantresumeai.com" 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full text-center border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary/5 transition-colors"
-              >
-                Buy Now
-              </a>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -296,7 +267,7 @@ export default function InstantResumeAIPage() {
             <div className="border-b border-gray-200 pb-6">
               <h3 className="text-xl font-bold text-gray-900 mb-3">Does InstantResumeAI work with ATS systems?</h3>
               <p className="text-gray-600">
-                Yes! Our AI optimizes for 95% of ATS platforms including Workday, Greenhouse, Taleo, and more. We use formatting that's proven to pass automated screening.
+                Yes. InstantResumeAI is an ATS-friendly resume optimizer. Upload your resume and a job description, and it suggests missing skills and keywords.
               </p>
             </div>
 
@@ -310,14 +281,14 @@ export default function InstantResumeAIPage() {
             <div className="border-b border-gray-200 pb-6">
               <h3 className="text-xl font-bold text-gray-900 mb-3">What file formats are supported?</h3>
               <p className="text-gray-600">
-                Export as PDF, DOCX, or TXT for maximum compatibility with job applications and ATS systems.
+                Upload a DOC or DOCX resume. Download the optimized resume as a DOCX file.
               </p>
             </div>
 
             <div className="border-b border-gray-200 pb-6">
               <h3 className="text-xl font-bold text-gray-900 mb-3">How long does it take to create a resume?</h3>
               <p className="text-gray-600">
-                Most users complete their resume in 5-10 minutes. The AI does the heavy lifting, you just review and refine.
+                Most users complete their resume in minutes. The AI does the heavy lifting, you just review and refine.
               </p>
             </div>
 

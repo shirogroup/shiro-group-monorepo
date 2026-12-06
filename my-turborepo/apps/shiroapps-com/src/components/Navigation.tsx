@@ -9,6 +9,7 @@ export default function Navigation() {
   const links = [
     { label: 'Free Assessment', href: '/#assessment' },
     { label: 'Apps', href: '/apps' },
+    // Homepage #services is the hiring-compliance offer. The separate /services page is custom AI development, already linked in the footer as "All Services".
     { label: 'Services', href: '/#services' },
     { label: 'Case Studies', href: '/case-studies' },
     { label: 'Contact', href: '/contact' },

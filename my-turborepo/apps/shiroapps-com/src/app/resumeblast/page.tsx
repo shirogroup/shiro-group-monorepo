@@ -1,21 +1,43 @@
+import AppDetailTemplate from '@/components/AppDetailTemplate'
 import JsonLd from '@/components/JsonLd'
-import { pageMetadata, webPageJsonLd } from '@/lib/seo'
+import { appPageJsonLd, pageMetadata } from '@/lib/seo'
 
 const title = 'ResumeBlast - AI-Powered Resume Distribution to Recruiters'
-const description = 'ResumeBlast automates resume distribution to a verified recruiter database via AI-analyzed, multi-wave email campaigns.'
+const description = 'ResumeBlast.ai sends your resume directly to verified recruiters via AI-powered 3-wave email campaigns. Reach 250–500 recruiters automatically. Start free — no credit card needed.'
 
 export const metadata = pageMetadata({
   title,
   description,
   path: '/resumeblast',
-  keywords: 'resume distribution, recruiter outreach, job application automation, ResumeBlast',
+  keywords: 'AI recruiter outreach, send resume to recruiters, resume distribution, 3-wave recruiter campaign, ResumeBlast',
 })
 
 export default function Page() {
   return (
     <>
-      <JsonLd data={webPageJsonLd({ title, description, path: '/resumeblast' })} />
-      <div>Coming Soon</div>
+      <JsonLd
+        data={appPageJsonLd({
+          title,
+          description,
+          path: '/resumeblast',
+          name: 'ResumeBlast',
+          applicationCategory: 'HR / Recruiting',
+          applicationUrl: 'https://resumeblast.ai',
+        })}
+      />
+      <AppDetailTemplate
+        name="ResumeBlast"
+        tagline="Send your resume directly to verified recruiters."
+        category="HR / Recruiting"
+        status="Live"
+        description={description}
+        highlights={[
+          'AI-powered 3-wave email campaigns to verified recruiters',
+          'Reach 250–500 recruiters automatically',
+          'Start free — no credit card needed',
+        ]}
+        externalUrl="https://resumeblast.ai"
+      />
     </>
   )
 }
