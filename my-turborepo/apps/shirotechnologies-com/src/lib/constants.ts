@@ -115,7 +115,7 @@ export const PRODUCTS = {
     },
     {
       name: 'CloudSourceHRM',
-      url: 'https://cloudsourcehrm.com',
+      url: 'https://www.cloudsourcehrm.net',
       description: 'AI-powered HR management platform',
       category: 'HR Tech',
     },

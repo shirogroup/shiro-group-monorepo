@@ -61,7 +61,7 @@ export function AISavingsCalculator() {
   }
 
   return (
-    <div id="calculator" className="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-xl">
+    <div id="calculator" className="scroll-mt-40 max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-xl">
       <div className="text-center mb-10">
         <h3 className="text-3xl md:text-4xl font-bold text-shiro-black mb-3">
           AI Transformation Savings Calculator
