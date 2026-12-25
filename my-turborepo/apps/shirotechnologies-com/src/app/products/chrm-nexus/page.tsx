@@ -54,7 +54,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
     name: 'CHRM Nexus',
-    url: 'https://cloudsourcehrm.com',
+    url: 'https://www.cloudsourcehrm.com',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     description: 'Enterprise Recruitment Data-as-a-Service (DaaS) platform. Aggregates job data from multiple verified sources, normalizes it with Gemini AI, and delivers clean structured JSON via REST API.',
@@ -267,7 +267,7 @@ export default function CHRMNexusPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://cloudsourcehrm.com"
+                href="https://www.cloudsourcehrm.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-white font-semibold rounded-lg text-lg transition-all shadow-md"
@@ -275,7 +275,7 @@ export default function CHRMNexusPage() {
                 Request Early Access →
               </a>
               <a
-                href="https://cloudsourcehrm.com"
+                href="https://www.cloudsourcehrm.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 border border-gray-300 text-gray-700 hover:bg-gray-50 font-semibold rounded-lg text-lg transition-colors"
@@ -381,7 +381,7 @@ export default function CHRMNexusPage() {
                 <p className="text-sm text-gray-500 mb-2">{tier.access}</p>
                 <p className="text-xs text-gray-400 mb-6">Ideal for: {tier.ideal}</p>
                 <a
-                  href="https://cloudsourcehrm.com"
+                  href="https://www.cloudsourcehrm.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full px-4 py-2.5 bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-semibold rounded-lg text-sm hover:from-yellow-600 hover:to-orange-600 transition-all"
@@ -412,7 +412,7 @@ export default function CHRMNexusPage() {
             <h2 className="text-3xl font-bold mb-4">Ready for Enterprise Recruitment Intelligence?</h2>
             <p className="text-yellow-100 mb-8 text-lg">Request early access and our team will contact you within one business day.</p>
             <a
-              href="https://cloudsourcehrm.com"
+              href="https://www.cloudsourcehrm.com"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-10 py-4 bg-white text-orange-700 font-bold rounded-lg hover:bg-orange-50 transition-colors text-lg"

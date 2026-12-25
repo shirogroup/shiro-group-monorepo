@@ -23,7 +23,7 @@ export function Header() {
               </a>
             </div>
             <div className="flex gap-6">
-              <Link href="#calculator" className="hover:text-shiro-red transition-colors">
+              <Link href="/#calculator" className="hover:text-shiro-red transition-colors">
                 Calculate Savings
               </Link>
               <Link href="/contact" className="hover:text-shiro-red transition-colors">

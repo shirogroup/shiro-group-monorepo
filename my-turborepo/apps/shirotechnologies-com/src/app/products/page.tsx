@@ -63,7 +63,7 @@ const jsonLd = {
       item: {
         '@type': 'SoftwareApplication',
         name: 'CloudSourceHRM',
-        url: 'https://cloudsourcehrm.us',
+        url: 'https://www.cloudsourcehrm.net',
         applicationCategory: 'BusinessApplication',
         applicationSubCategory: 'HR Automation Software',
         operatingSystem: 'Web',
@@ -168,7 +168,7 @@ const products = [
     geography: 'Global',
     category: 'HR Automation · ATS · Talent Acquisition',
     cta: 'Start Free Trial',
-    ctaHref: 'https://cloudsourcehrm.us',
+    ctaHref: 'https://www.cloudsourcehrm.net',
     learnMoreHref: '/products/cloudsourcehrm',
     icon: '🧠',
     accentColor: 'border-blue-500',

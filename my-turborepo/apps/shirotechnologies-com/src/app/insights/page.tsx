@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { INSIGHT_ARTICLES, getInsightPath } from '@/lib/insights'
 
 export const metadata: Metadata = {
   title: 'Insights - AI Trends & Enterprise Transformation',
@@ -15,51 +16,6 @@ export const metadata: Metadata = {
 }
 
 export default function InsightsPage() {
-  const insights = [
-    {
-      title: 'Gartner 2025: 40% of Enterprise Apps to Feature Agentic AI by 2026',
-      date: 'December 2025',
-      category: 'Market Trends',
-      summary: 'Gartner predicts explosive growth in task-specific AI agents, rising from <5% in 2025 to 40% by end of 2026.',
-      link: '#',
-    },
-    {
-      title: 'Why Vertical AI SaaS Commands 8-12x Revenue Multiples',
-      date: 'December 2025',
-      category: 'Valuation',
-      summary: 'Industry-specific AI platforms achieving premium valuations through defensible moats and high switching costs.',
-      link: '#',
-    },
-    {
-      title: 'RPA vs IPA: Understanding the Evolution of Process Automation',
-      date: 'November 2025',
-      category: 'Technology',
-      summary: 'From rule-based RPA to intelligent process automation with AI-powered decision making and document processing.',
-      link: '#',
-    },
-    {
-      title: 'The Services-to-SaaS Transition: A Founder\'s Playbook',
-      date: 'November 2025',
-      category: 'Strategy',
-      summary: 'How strategic services revenue funds SaaS innovation without dilution, with real metrics and timelines.',
-      link: '#',
-    },
-    {
-      title: 'Offshore Development in 2026: Beyond Cost Arbitrage',
-      date: 'October 2025',
-      category: 'Global Delivery',
-      summary: 'Follow-the-sun development, specialized talent pools, and the evolving value proposition of offshore partnerships.',
-      link: '#',
-    },
-    {
-      title: 'Multiagent AI Systems: The Next Frontier in Enterprise Automation',
-      date: 'October 2025',
-      category: 'Technology',
-      summary: 'Coordinating multiple specialized AI agents to handle complex, multi-step business processes autonomously.',
-      link: '#',
-    },
-  ]
-
   return (
     <>
       {/* Hero */}
@@ -78,8 +34,8 @@ export default function InsightsPage() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="grid gap-8">
-            {insights.map((insight, idx) => (
-              <article key={idx} className="bg-white border-2 border-gray-200 rounded-lg p-8 hover:border-shiro-red hover:shadow-xl transition-all">
+            {INSIGHT_ARTICLES.map((insight) => (
+              <article key={insight.slug} className="bg-white border-2 border-gray-200 rounded-lg p-8 hover:border-shiro-red hover:shadow-xl transition-all">
                 <div className="flex flex-col md:flex-row md:items-start gap-6">
                   <div className="flex-1">
                     <div className="flex items-center gap-4 mb-3">
@@ -89,17 +45,19 @@ export default function InsightsPage() {
                       <span className="text-sm text-gray-500">{insight.date}</span>
                     </div>
                     <h2 className="text-2xl font-bold text-shiro-black mb-3">
-                      {insight.title}
+                      <Link href={getInsightPath(insight.slug)} className="hover:text-shiro-red transition-colors">
+                        {insight.title}
+                      </Link>
                     </h2>
                     <p className="text-gray-600 mb-4">
                       {insight.summary}
                     </p>
-                    <a
-                      href={insight.link}
+                    <Link
+                      href={getInsightPath(insight.slug)}
                       className="text-shiro-red hover:text-shiro-red-dark font-semibold inline-flex items-center"
                     >
                       Read More →
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </article>

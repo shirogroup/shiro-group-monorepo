@@ -127,7 +127,7 @@ export function Footer() {
             {/* Left column */}
             <div className="space-y-1">
               <p className="font-semibold text-gray-300">
-                © 2025 SHIRO Technologies LLC. All rights reserved.
+                © 2026 SHIRO Technologies LLC. All rights reserved.
               </p>
               <p>EST. 2001</p>
               <p>

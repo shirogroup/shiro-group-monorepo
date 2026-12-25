@@ -54,7 +54,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
     name: 'CloudSourceHRM',
-    url: 'https://cloudsourcehrm.us',
+    url: 'https://www.cloudsourcehrm.net',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     description: 'AI-powered workforce intelligence and hiring automation platform for recruiters, HR teams, and enterprises.',
@@ -207,7 +207,7 @@ export default function CloudSourceHRMPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://cloudsourcehrm.us"
+                href="https://www.cloudsourcehrm.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 text-white font-semibold rounded-lg text-lg transition-all shadow-md"
@@ -215,7 +215,7 @@ export default function CloudSourceHRMPage() {
                 Start Free Trial →
               </a>
               <a
-                href="https://cloudsourcehrm.us"
+                href="https://www.cloudsourcehrm.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 border border-gray-300 text-gray-700 hover:bg-gray-50 font-semibold rounded-lg text-lg transition-colors"
@@ -305,7 +305,7 @@ export default function CloudSourceHRMPage() {
             <p className="text-blue-100 mb-8 text-lg">Start your free trial today. No credit card required.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://cloudsourcehrm.us"
+                href="https://www.cloudsourcehrm.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-white text-blue-700 font-bold rounded-lg hover:bg-blue-50 transition-colors"
@@ -313,7 +313,7 @@ export default function CloudSourceHRMPage() {
                 Start Free Trial →
               </a>
               <a
-                href="https://cloudsourcehrm.us"
+                href="https://www.cloudsourcehrm.net"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"

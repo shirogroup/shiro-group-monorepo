@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { INSIGHT_ARTICLES, getInsightPath } from '@/lib/insights'
 
 const SITE_URL = 'https://www.shirotechnologies.com'
 
@@ -21,6 +22,7 @@ const ROUTES = [
   '/industries',
   '/global-presence',
   '/insights',
+  ...INSIGHT_ARTICLES.map((article) => getInsightPath(article.slug)),
   '/about',
   '/careers',
   '/investors',
