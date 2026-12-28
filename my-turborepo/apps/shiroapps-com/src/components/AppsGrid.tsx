@@ -20,7 +20,7 @@ const STATUS_STYLES: Record<Status, string> = {
 }
 
 const APPS: App[] = [
-  { name: 'InstantResumeAI', desc: 'AI-powered resume generation in seconds', tag: 'HR / Recruiting', status: 'Live', href: '/instantresumeai' },
+  { name: 'InstantResumeAI', desc: 'AI-powered resume optimization in minutes', tag: 'HR / Recruiting', status: 'Live', href: 'https://instantresumeai.com', external: true },
   { name: 'ResumeBlast', desc: 'Bulk resume distribution to recruiters', tag: 'HR / Recruiting', status: 'Live', href: '/resumeblast' },
   { name: 'CloudSourceHRM', desc: 'Cloud-based human resource management', tag: 'HR / Recruiting', status: 'Live', href: '/cloudsourcehrm' },
   { name: 'Career Accel Platform', desc: 'AI career tools and recruiter services for tech professionals', tag: 'HR / Recruiting', status: 'Live', href: '/apps/career-accel-platform' },

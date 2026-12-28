@@ -41,7 +41,7 @@ const SERVICES = [
 ]
 
 const APPS_TEASER = [
-  { name: 'InstantResumeAI', desc: 'AI-powered resume generation in seconds' },
+  { name: 'InstantResumeAI', desc: 'AI-powered resume optimization in minutes' },
   { name: 'ResumeBlast', desc: 'Bulk resume distribution to recruiters' },
   { name: 'CloudSourceHRM', desc: 'Cloud-based human resource management' },
 ]
